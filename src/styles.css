@@ -674,6 +674,16 @@
   }
 }
 
+/* ECG pulse travelling along the medallion trace (pathLength = 1) */
+@keyframes ecg {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -1;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
