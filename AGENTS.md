@@ -7,24 +7,11 @@
 >
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
-
-## What Lovable manages
-
-Rules outside this block are the project's own. Change the pieces below in
-Lovable, not by hand. With the [Lovable MCP](https://mcp.lovable.dev)
-connected, `send_message` asks Lovable to do it; otherwise ask the user to
-use the editor.
-
-- **Database.** Do not add or edit `supabase/migrations/` or `drizzle/`.
-  Ask Lovable to change the schema.
-- **Generated files.** Do not edit a file whose header says it is automatically
-  generated.
-- **AI gateway.** Keep model calls on Lovable's gateway, and keep
-  `LOVABLE_API_KEY` out of browser code.
-- **Connectors.** Lovable provides native connectors. `list_connectors` shows
-  which are enabled; `get_connector_setup_url` only returns the dashboard link. When a
-  connector is enabled, calls go through the connector gateway and need
-  `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
-  own key and store it in Secrets.
-- **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All portfolio copy, links and projects live in `src/content/site.ts`; components only render it — keeps content editable without touching UI.
+- Portfolio sections live in `src/components/portfolio/`, composed on the single `/` route with anchor ids — the owner explicitly asked for one smooth-scrolling page.
+- Motion helpers live in `src/hooks/use-motion.ts` and write classes/CSS vars directly instead of React state — keeps scroll/pointer effects at 60fps.
+- Scroll-reveal CSS is gated on the `html.js` class set by the inline theme script — content stays visible without JS.
+- Theme (light/dark) is applied by an inline script in `__root.tsx` before paint and persisted in localStorage — avoids a flash of the wrong theme.
