@@ -257,7 +257,7 @@ export const education = [
   {
     degree: "12th",
     school: "Department of Pre-University Education, Karnataka",
-    period: "[Year]",
+    period: "2018-2019",
     score: "94%",
   },
 ];
