@@ -1,4 +1,4 @@
-# Jayanthcm07
+# Jayanthcm
 
 https://lovable.dev/projects/6cef85b4-4904-400e-9931-9efd0719fc85 this is my project
 
