@@ -4,7 +4,7 @@ https://lovable.dev/projects/6cef85b4-4904-400e-9931-9efd0719fc85 this is my pro
 
 This project was built with [Lovable](https://lovable.dev).
 
-**Live app**: https://jayanthcm07.lovable.app
+**Live app**: https://jayanthcm.lovable.app
 
 ## Build with Lovable
 
