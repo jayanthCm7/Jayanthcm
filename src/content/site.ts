@@ -2,11 +2,6 @@
  * Site content — edit text, links and projects here without touching components.
  * Anything written in [square brackets] is a placeholder for you to replace.
  */
-import opdCompassShot from "@/assets/opd-compass.png.asset.json";
-import antibioticsPoster from "@/assets/responsible-antibiotic-use-poster.png.asset.json";
-import paracetamolPoster from "@/assets/paracetamol-overdose-poster.png.asset.json";
-import hypertensionPoster from "@/assets/hypertension-awareness-poster.png.asset.json";
-import denguePoster from "@/assets/dengue-warning-signs-poster.png.asset.json";
 
 export const site = {
   name: "Dr Jayanth C M",
@@ -141,7 +136,7 @@ export const featuredProject = {
   year: "2026",
   live: "https://opdcompass.medtech.workers.dev",
   code: "https://github.com/yourusername/opd-compass", // [replace]
-  image: opdCompassShot.url,
+  image: "https://jayanthcm.lovable.app/__l5e/assets-v1/f320ee34-29d4-4e2f-95d7-0da5a8fe6ff7/opd-compass.png",
   description:
     "Browser-based OPD reference covering 64 cases (46 Medicine, 18 Obstetrics & Gynaecology) with diagnosis, investigations, treatment guidance, cautions and red-flag referral criteria.",
   stats: [
@@ -188,22 +183,22 @@ export const medicalWritingCopy = {
 export const medicalWritingProjects = [
   {
     title: "Antibiotics: Responsible Use",
-    image: antibioticsPoster.url,
+    image: "https://jayanthcm.lovable.app/__l5e/assets-v1/0cc58b67-cc7e-45ac-81fa-068a47e498a8/responsible-antibiotic-use-poster.png",
     alt: "Educational poster about responsible antibiotic use",
   },
   {
     title: "Paracetamol Overdose: Medication Safety",
-    image: paracetamolPoster.url,
+    image: "https://jayanthcm.lovable.app/__l5e/assets-v1/e34443c0-c9d4-4cf0-83cf-38ffc93bcf1c/paracetamol-overdose-poster.png",
     alt: "Educational poster about paracetamol overdose and medication safety",
   },
   {
     title: "Hypertension Awareness",
-    image: hypertensionPoster.url,
+    image: "https://jayanthcm.lovable.app/__l5e/assets-v1/828fdc78-f73d-4a1d-96e4-c7c02c1866ae/hypertension-awareness-poster.png",
     alt: "Educational poster about hypertension awareness",
   },
   {
     title: "Dengue Warning Signs",
-    image: denguePoster.url,
+    image: "https://jayanthcm.lovable.app/__l5e/assets-v1/07de061f-ff67-48c3-8e80-a69e5cb76e4d/dengue-warning-signs-poster.png",
     alt: "Educational poster about dengue warning signs",
   },
 ];
